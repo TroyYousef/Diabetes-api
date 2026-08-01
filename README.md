@@ -1,2 +1,8 @@
-# Diabetes-api
-lab analyzer for Diabetes(HBA1C)
+---
+title: HbA1c Diabetes Predictor
+emoji: 🩺
+colorFrom: blue
+colorTo: green
+sdk: docker
+pinned: false
+---

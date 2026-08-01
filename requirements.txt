@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+openai
+pillow
+pdf2image
+xgboost
+scikit-learn
+pandas
+numpy
+joblib
+python-dotenv
+python-multipart
+pydantic[email]
+imbalanced-learn
